@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "product": "OpenWT-GroundCrew-Fixes",
+  "id": "groundcrew.fixes.v1_0_2",
+  "version": "0.1.1",
+  "openwtVersion": "1.0.2",
+  "buildId": "2.63.0.32-9501ac2dfa2269b3",
+  "category": "版本补丁",
+  "cumulative": true,
+  "includes": [
+    "GC102-001",
+    "GC102-002"
+  ],
+  "notes": "OpenWT 1.0.2 综合补丁。调整批量购买已研发配件时的补给预算判断，以及普通陆战街机和历史模式的地图筛选与权重。单件购买问题未复现，机库和实战表现待验证。请使用专用补丁工具，旧版启动器尚未集成，不可作为普通 Mod 导入。本体版本不变。",
+  "package": {
+    "file": "groundcrew.fixes.v1_0_2.zip",
+    "url": "https://github.com/cnlaosiji/OpenWT-GroundCrew-Updates/releases/download/groundcrew.fixes.v1_0_2-v0.1.1/groundcrew.fixes.v1_0_2.zip",
+    "size": 32132,
+    "sha256": "3ceb70ecaf319303d3514634179016777a88ab0d96575a8425bdc2d35167eaf3"
+  },
+  "members": {
+    "delta.json": "be53aa6aa210845486e417c6b2976e8c2f797c271f9eb2b45fb01b1e5fbd6b0a",
+    "fixes.json": "c60dce894e89d516378209301f81959d5d10e65e971163503b45add047652aa7",
+    "FIXES.md": "9fb9445728052de8cbfe10a08170fcabdbf8d373fa536654c083b7a5be0d3c6a"
+  }
+}

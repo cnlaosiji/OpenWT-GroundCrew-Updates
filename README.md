@@ -4,6 +4,7 @@
 
 ## 目录
 
+- [OpenWT 1.0.2 综合补丁 0.1.1](fixes/1.0.2/0.1.1/) 修正配件批量购买和普通陆战选图。[下载玩家包及查看使用说明](https://github.com/cnlaosiji/OpenWT-GroundCrew-Updates/releases/tag/groundcrew.fixes.v1_0_2-v0.1.1)。
 - [火控 1.3.1](ai/) 包含原生 ModSDK API 2 模组、策略源码、适配器生成器、安装与回退工具。当前目标为 OpenWT 1.0.2，构建号 2.63.0.32-9501ac2dfa2269b3。普通包单独安装不能完整启用火控。
 - [旧版名称修复](legacy/unit-names/) 仅适用于特定 1.0.1 原始语言包，保留作历史参考。1.0.2 已内置同类修复，无需再安装。
 - [签名发布工具](release/README.md) 和 [目录 v2 标准](release/V2.md) 支持签名、依赖检查、版本校验和按条目准备安装输入。fixtures 内是隔离测试数据，公钥仅用于模拟目录，不得作为正式信任来源。

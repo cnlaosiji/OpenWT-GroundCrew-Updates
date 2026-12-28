@@ -1,0 +1,787 @@
+{
+ "abandoned_factory_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "abandoned_town_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "africa_desert_02_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "africa_desert_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "alaska_town_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "alps_dom": {
+  "realistic": [
+   1.0,
+   8.7
+  ],
+  "arcade": [
+   1.0,
+   8.7
+  ]
+ },
+ "american_valley_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "aral_sea_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "arctic_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "arctic_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "ardennes_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "ardennes_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "ardennes_snow_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "ardennes_snow_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "berlin_dom": {
+  "realistic": [
+   3.7,
+   6.7
+  ],
+  "arcade": [
+   3.7,
+   6.7
+  ]
+ },
+ "breslau_dom": {
+  "realistic": [
+   5.7,
+   20.0
+  ],
+  "arcade": [
+   5.7,
+   20.0
+  ]
+ },
+ "container_port_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "eastern_europe_02_dom": {
+  "realistic": [
+   4.0,
+   20.0
+  ],
+  "arcade": [
+   4.0,
+   20.0
+  ]
+ },
+ "eastern_europe_dom": {
+  "realistic": [
+   1.0,
+   4.0
+  ],
+  "arcade": [
+   1.0,
+   4.0
+  ]
+ },
+ "european_province_dom": {
+  "realistic": [
+   5.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "falklands_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "finland_dom": {
+  "realistic": [
+   2.3,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "fortress_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "fulda_02_dom": {
+  "realistic": [
+   9.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "fulda_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "greece_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "guadalcanal_dom": {
+  "realistic": [
+   3.7,
+   8.7
+  ],
+  "arcade": [
+   2.3,
+   8.7
+  ]
+ },
+ "hurtgen_02_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "hurtgen_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "iberian_castle_dom": {
+  "realistic": [
+   2.3,
+   20.0
+  ],
+  "arcade": [
+   2.3,
+   20.0
+  ]
+ },
+ "ireland_dom": {
+  "realistic": [
+   1.0,
+   8.7
+  ],
+  "arcade": [
+   1.0,
+   8.7
+  ]
+ },
+ "israel_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "japan_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "karelia_dom": {
+  "realistic": [
+   1.0,
+   8.7
+  ],
+  "arcade": [
+   1.0,
+   8.7
+  ]
+ },
+ "karpaty_dom": {
+  "realistic": [
+   2.3,
+   20.0
+  ],
+  "arcade": [
+   2.3,
+   7.7
+  ]
+ },
+ "korea_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "krymsk_dom": {
+  "realistic": [
+   1.0,
+   8.7
+  ],
+  "arcade": [
+   1.0,
+   8.7
+  ]
+ },
+ "kursk_villages_02_dom": {
+  "realistic": [
+   9.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "kursk_villages_dom": {
+  "realistic": [
+   3.7,
+   6.3
+  ],
+  "arcade": [
+   3.7,
+   6.3
+  ]
+ },
+ "lazzaro_italy_new_city_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   5.0,
+   20.0
+  ]
+ },
+ "middle_east_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "mozdok_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "mozdok_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "netherlands_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "netherlands_dom": {
+  "realistic": [
+   1.0,
+   7.7
+  ],
+  "arcade": [
+   1.0,
+   7.7
+  ]
+ },
+ "night_arctic_02_dom": {
+  "realistic": null,
+  "arcade": null
+ },
+ "night_arctic_dom": {
+  "realistic": null,
+  "arcade": null
+ },
+ "normandy_02_dom": {
+  "realistic": [
+   2.3,
+   20.0
+  ],
+  "arcade": [
+   2.3,
+   20.0
+  ]
+ },
+ "normandy_dom": {
+  "realistic": [
+   3.7,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "northern_india_02_dom": {
+  "realistic": [
+   9.0,
+   20.0
+  ],
+  "arcade": [
+   9.0,
+   20.0
+  ]
+ },
+ "northern_india_dom": {
+  "realistic": [
+   6.7,
+   8.7
+  ],
+  "arcade": [
+   7.3,
+   8.7
+  ]
+ },
+ "northern_valley_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   8.3,
+   20.0
+  ]
+ },
+ "northern_valley_dom": {
+  "realistic": [
+   2.3,
+   7.7
+  ],
+  "arcade": [
+   2.3,
+   7.7
+  ]
+ },
+ "nuclear_incident_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "poland_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "poland_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "poland_snow_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "poland_snow_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "red_desert_dom": {
+  "realistic": [
+   9.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "rheinland_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "rheinland_snow_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "sector_montmedy_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   8.3,
+   20.0
+  ]
+ },
+ "sector_montmedy_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "sector_montmedy_snow_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   8.3,
+   20.0
+  ]
+ },
+ "sector_montmedy_snow_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "sinai_02_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ },
+ "sinai_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "soviet_range_dom": {
+  "realistic": [
+   2.3,
+   20.0
+  ],
+  "arcade": [
+   2.3,
+   20.0
+  ]
+ },
+ "soviet_suburban_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "soviet_suburban_snow_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "stalingrad_factory_dom": {
+  "realistic": [
+   2.3,
+   7.7
+  ],
+  "arcade": [
+   3.7,
+   7.7
+  ]
+ },
+ "sweden_dom": {
+  "realistic": [
+   2.3,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "tunisia_02_dom": {
+  "realistic": [
+   9.7,
+   20.0
+  ],
+  "arcade": [
+   9.7,
+   20.0
+  ]
+ },
+ "tunisia_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   2.3,
+   20.0
+  ]
+ },
+ "vietnam_hills_02_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   8.3,
+   20.0
+  ]
+ },
+ "vietnam_hills_dom": {
+  "realistic": [
+   5.0,
+   20.0
+  ],
+  "arcade": [
+   3.7,
+   20.0
+  ]
+ },
+ "vlaanderen_dom": {
+  "realistic": [
+   1.0,
+   20.0
+  ],
+  "arcade": [
+   1.0,
+   20.0
+  ]
+ },
+ "volokolamsk_02_dom": {
+  "realistic": [
+   9.7,
+   20.0
+  ],
+  "arcade": null
+ },
+ "volokolamsk_dom": {
+  "realistic": [
+   3.7,
+   8.7
+  ],
+  "arcade": [
+   3.7,
+   8.7
+  ]
+ },
+ "western_europe_dom": {
+  "realistic": [
+   6.7,
+   20.0
+  ],
+  "arcade": [
+   6.7,
+   20.0
+  ]
+ }
+}
