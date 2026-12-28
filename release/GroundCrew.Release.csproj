@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Version>0.5.0</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseAppHost>false</UseAppHost>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <Configurations>Debug;Release;Test</Configurations>
+    <DefineConstants Condition="'$(Configuration)' == 'Test'">$(DefineConstants);ISOLATED_TEST</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <AssemblyMetadata Include="PublisherPin" Value="$(PublisherPin)" />
+  </ItemGroup>
+  <Target Name="CheckPin" BeforeTargets="CoreCompile" Condition="'$(PublisherPin)' != ''">
+    <Error Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('$(PublisherPin)', '^[0-9a-f]{64}$'))" Text="PublisherPin 必须是 64 位小写十六进制指纹" />
+  </Target>
+</Project>

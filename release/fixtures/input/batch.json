@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "product": "OpenWT-GroundCrew-Updates",
+  "mods": [
+    {
+      "id": "wop.fc",
+      "name": "AI仿玩家向火控调优",
+      "kind": "paired",
+      "version": "1.3.1",
+      "buildId": "2.63.0.32-9501ac2dfa2269b3",
+      "apiVersion": 2,
+      "description": "火控模组与同版适配包须成对使用。",
+      "category": "陆战",
+      "dependencies": [],
+      "notes": "真实 1.3.1 双包，仅供本地联调。"
+    },
+    {
+      "id": "groundcrew.sample",
+      "name": "地勤站原生示例",
+      "kind": "native",
+      "version": "1.0.0",
+      "buildId": "2.63.0.32-9501ac2dfa2269b3",
+      "apiVersion": 2,
+      "description": "仅供本地目录联调，未声明资源、补丁或脚本。",
+      "author": "OpenWT 地勤站",
+      "category": "示例",
+      "dependencies": [],
+      "notes": "默认关闭。没有脚本、资源或补丁。"
+    }
+  ]
+}

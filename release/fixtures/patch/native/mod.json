@@ -1,0 +1,11 @@
+{
+  "apiVersion": 2,
+  "id": "groundcrew.patch.demo",
+  "name": "模拟补丁 · 展示验证",
+  "version": "0.1.0",
+  "description": "仅用于离线展示验证，不改变游戏内容。",
+  "defaultEnabled": false,
+  "dependencies": [],
+  "provides": [],
+  "patches": []
+}

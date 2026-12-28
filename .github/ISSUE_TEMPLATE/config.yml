@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 地勤站统一问题反馈
+    url: https://github.com/cnlaosiji/OpenWT-GroundCrew/issues/new/choose
+    about: 启动器、版本补丁、AI 和其他模组问题均在主仓库登记。

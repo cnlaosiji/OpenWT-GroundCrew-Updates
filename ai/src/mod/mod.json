@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "wop.fc",
+  "name": "AI仿玩家向火控调优",
+  "version": "1.3.1",
+  "defaultEnabled": true,
+  "description": "本火控的调教方向为偏向玩家真实游玩的体验。此包提供火控策略模块。完整行为及陆战 AI 设置需要同版地勤站火控适配包，单独导入不会接管原版火控。",
+  "provides": [
+    {
+      "id": "wop.fc.script.policy",
+      "type": "gameplay.script",
+      "data": {
+        "scripts": [
+          "scripts/policy_common.das"
+        ]
+      }
+    }
+  ],
+  "dependencies": []
+}

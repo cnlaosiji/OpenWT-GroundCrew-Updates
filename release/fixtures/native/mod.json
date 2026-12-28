@@ -1,0 +1,11 @@
+{
+  "apiVersion": 2,
+  "id": "groundcrew.sample",
+  "name": "地勤站原生示例",
+  "version": "1.0.0",
+  "description": "仅供本地目录联调，未声明资源、补丁或脚本。",
+  "defaultEnabled": false,
+  "dependencies": [],
+  "provides": [],
+  "patches": []
+}
