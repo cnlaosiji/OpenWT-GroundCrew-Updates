@@ -1,0 +1,50 @@
+{
+  "stock": {
+    "before": "6e36c25755b55ef47067e15cefccd2f7d8ed079fc2fc89fc3bac972f577b5595",
+    "after": "c2d2e98388067282d4f1cd56f024552c412adb412961e390865aa5906bf9d329",
+    "edits": [
+      [
+        3752,
+        3752,
+        "    if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n        names.add(deployment.GAME)\n"
+      ],
+      [
+        8537,
+        8537,
+        "            if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n                reactive_gui.apply_gc102_014_game(table)\n"
+      ]
+    ]
+  },
+  "paired": {
+    "before": "a451e0dda1d6225e5c550f8f7ef98f7466305c060be04b7f841b02788588917d",
+    "after": "87aab97811d7b0cf09c50271fdebbf65733b2a88c978af75cdea25ae185ee763",
+    "edits": [
+      [
+        3752,
+        3752,
+        "    if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n        names.add(deployment.GAME)\n"
+      ],
+      [
+        8694,
+        8694,
+        "            if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n                reactive_gui.apply_gc102_014_game(table)\n"
+      ]
+    ]
+  },
+  "legacy": {
+    "before": "85f16c8e390af51a16a2bc26e6b386306b1603c22098a1cdac5c4b4823fd80e0",
+    "after": "d6b1ecbf08f823fc8acf106db8addc14995a5a1acc3e29d5ca0c8d8da927691b",
+    "edits": [
+      [
+        3752,
+        3752,
+        "    if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n        names.add(deployment.GAME)\n"
+      ],
+      [
+        8684,
+        8684,
+        "            if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n                reactive_gui.apply_gc102_014_game(table)\n"
+      ]
+    ]
+  }
+}

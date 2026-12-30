@@ -1,0 +1,1 @@
+if not _gc_allowed(world, mode, rating):

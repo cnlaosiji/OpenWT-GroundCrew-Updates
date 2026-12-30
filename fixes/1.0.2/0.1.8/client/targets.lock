@@ -1,0 +1,142 @@
+{
+  "backend/ai_loadouts.py": {
+    "hash": "fc4e31c3df492c8e19b403f23573d823fa86051e202a0032f70a04500bb601a4",
+    "length": 14213
+  },
+  "backend/air_bots.py": {
+    "hash": "e0ff3ef2a0b04fac4462f422988be73358c5ab2821757ff674fd77025cdde8c4",
+    "length": 48206
+  },
+  "backend/air_fuel.py": {
+    "hash": "dfb48f55c28cce7de8d97b1cdb5e6e6586806dd81f3a59119f9b7bd57815efe4",
+    "length": 3621
+  },
+  "backend/air_payloads.py": {
+    "hash": "d548c2959a3a1ea29383b05f2c1984d2d5dd3fe19a1593d2ab611f4ffc55feb8",
+    "length": 10659
+  },
+  "backend/battle_awards.py": {
+    "hash": "b033c3e9937f838de13bc3d0d69d138dfc2dda1114ef527296c87f9fe51cb9a6",
+    "length": 27022
+  },
+  "backend/battle_backups.py": {
+    "hash": "37a2a00e83574c5bd1c9e474b8ab843569ccffa1a4ce145809b3c1affb9a0b41",
+    "length": 7038
+  },
+  "backend/battle_participation.py": {
+    "hash": "726c1568fe580ba497f1285359e41ac3f6c56b01b89cf106ab76dad97421ebc3",
+    "length": 7595
+  },
+  "backend/battle_squads.py": {
+    "hash": "3d23a0029b98a89bd84181f0472a9fb12cef7dd9b9e63a7fb8ab6d3e7a8926cf",
+    "length": 19714
+  },
+  "backend/bot_banter.py": {
+    "hash": "634d817f300867c04b44e9f75f0d4280d9fedb59a5bdd005bcd52c498684c206",
+    "length": 1704216
+  },
+  "backend/bot_profiles.py": {
+    "hash": "fda7048aeaa15fc34990a2c3905426e8c561094b4adae76dd7e75b2122bca9bb",
+    "length": 6379
+  },
+  "backend/bots.py": {
+    "hash": "b6077682a58316bcb1709fd76ec12e4c4a3eaff219f245233c9a4d1ee8aecf71",
+    "length": 72116
+  },
+  "backend/cas_loadouts.py": {
+    "hash": "d1b543769dae78642da0423865e83be58fbefebf25cbd6f58e275b58df9a5d2c",
+    "length": 18148
+  },
+  "backend/core_settlement.py": {
+    "hash": "69f979f7304b98b1d20b0a0d841f7d38688e784cb35672149e4ae847476a5ff7",
+    "length": 2879
+  },
+  "backend/crew_replenish.py": {
+    "hash": "91de0e960aa0e7fdfbfa8bf003cf0290d301ab84def37e35134ee8a58308c83a",
+    "length": 7172
+  },
+  "backend/dynamic_battle_ratings.py": {
+    "hash": "cb2b9ece1e3690a69f50d0c4616da71d14a199e179b8165bfd728e90e2c0b9ea",
+    "length": 3733
+  },
+  "backend/ground_ai_difficulty.py": {
+    "hash": "b3e300787dc97e145482cbf46aedeac772391383018caac6e101a05a25029920",
+    "length": 11305
+  },
+  "backend/ground_player_ai.py": {
+    "hash": "1b9e16e34d8d69378b9bd6aa6ed9d3e99a6493cf73b01dac56ce5b1b79c609b1",
+    "length": 24564
+  },
+  "backend/heli_loadouts.py": {
+    "hash": "25248342ce8beab5f68bef52e04cd710e7c75ce33805933549c45d5ed6897169",
+    "length": 7805
+  },
+  "backend/infantry.py": {
+    "hash": "88978fd7e1dcc40d3f077c72ab61f7e3295d674e59ca8f71210110e0d5ae76d3",
+    "length": 13333
+  },
+  "backend/maps.py": {
+    "hash": "1176253141628b7f21aa502a40cf68ddcb180cf152548827e67afb8a3444a113",
+    "length": 28190
+  },
+  "backend/matchmaking_config.py": {
+    "hash": "cc8d27031426600af719870599c991e2fc6ce1e47ea64cce5165fa5cb04b34e2",
+    "length": 10302
+  },
+  "backend/modes.py": {
+    "hash": "0b31a8fec5229766f30d66d38992590c52b0cf04f9e8017e754786a9bcec87a0",
+    "length": 33636
+  },
+  "backend/modifications.py": {
+    "hash": "7fbcf145a484b5d4533b0aa36bd077bdd6f84e9745044bc65f8c40fc6e74fc87",
+    "length": 27719
+  },
+  "backend/research_efficiency.py": {
+    "hash": "7d5a699fae02d7eb9a61b7b103f2eadda9e29c40a4d4129a3b14e48303271737",
+    "length": 1387
+  },
+  "backend/rewards.py": {
+    "hash": "81bc08dfb5be6164e295c8bef34cca897f278cdce59e2d02565205b8b5b47799",
+    "length": 17880
+  },
+  "backend/service.py": {
+    "hash": "f173895dafe1d520da4d8bea7b6a6717a8fbec97fe5034032baa63717ec5078a",
+    "length": 313738
+  },
+  "backend/spawn_layouts.py": {
+    "hash": "9b306e4db13968fe42f1da4d71f46fc27775c129ae67b393dec2bbcd812d6b54",
+    "length": 18243
+  },
+  "backend/spawn_points.py": {
+    "hash": "d68a9d57fd245f09ed2cc9bfe871e05d9ba265bd68c8b550e3ca9ba2925ad7bd",
+    "length": 26016
+  },
+  "backend/squadrons.py": {
+    "hash": "f0dd70a1fe4b52a61445c4e62c7b218b1c09d4c7ac18ee260f92ac7429dc8e63",
+    "length": 8825
+  },
+  "backend/support_control.py": {
+    "hash": "f30ed09de79cc887419c057c6109284a74355374c0e698fbef7be010aff03732",
+    "length": 14651
+  },
+  "backend/task_actor_roster.py": {
+    "hash": "b9d079e59752c10e8d2f8d0754f5cbb53d588a2f3bef5c0cab5b03f42edd2967",
+    "length": 11302
+  },
+  "backend/tokyo_campaign.py": {
+    "hash": "7369eaa4cb6713a9c750ff81f36d455770bf5a7a83af3be1412c53bc701fe03a",
+    "length": 17844
+  },
+  "core/mode_gui.py": {
+    "hash": "b08211c381990bdbcfdb564cf58ad293972eee93db8de80b695f01dae5c04a0f",
+    "length": 4237
+  },
+  "core/reactive_gui.py": {
+    "hash": "eba415286deee90f909e4fc78cc4e8d3082ba067edebc94e59aac47797bbaa0c",
+    "length": 48171
+  },
+  "core/session_composer.py": {
+    "hash": "6e36c25755b55ef47067e15cefccd2f7d8ed079fc2fc89fc3bac972f577b5595",
+    "length": 35613
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve exact bytes, including edits with no final line break.
+* -text

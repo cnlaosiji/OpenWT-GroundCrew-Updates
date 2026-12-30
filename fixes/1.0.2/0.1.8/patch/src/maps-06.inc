@@ -1,0 +1,1 @@
+and _gc_allowed(m,match,map_rating)]

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Version>0.7.2</Version>
+    <Product>OpenWT 地勤站补丁工具</Product>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs;Adapter.cs;Attachments.cs;FixesContract.cs"/>
+    <EmbeddedResource Include="catalog.pem;bridge.json;bridge015.json;bridge016.json;targets.json;targets.lock;trusted.py;runtime.lock;LICENSE;OPENWT-NOTICE.txt" LogicalName="%(Filename)%(Extension)" />
+    <None Update="LICENSE;OPENWT-NOTICE.txt" CopyToPublishDirectory="Always" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+</Project>

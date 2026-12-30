@@ -29,3 +29,6 @@ evidence/
 !release/fixtures/**/groundcrew.patch.demo.zip
 release/tests/results.json
 release/fixtures/**/wop.fc*.zip
+
+# Required pinned OpenWT patch verification public key
+!/fixes/1.0.2/0.1.8/client/catalog.pem

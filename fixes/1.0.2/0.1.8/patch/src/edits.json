@@ -1,0 +1,282 @@
+{
+  "schema": 2,
+  "before": {
+    "backend/air_bots.py": "e0ff3ef2a0b04fac4462f422988be73358c5ab2821757ff674fd77025cdde8c4",
+    "backend/bots.py": "b6077682a58316bcb1709fd76ec12e4c4a3eaff219f245233c9a4d1ee8aecf71",
+    "backend/ground_player_ai.py": "1b9e16e34d8d69378b9bd6aa6ed9d3e99a6493cf73b01dac56ce5b1b79c609b1",
+    "backend/maps.py": "1176253141628b7f21aa502a40cf68ddcb180cf152548827e67afb8a3444a113",
+    "backend/modes.py": "0b31a8fec5229766f30d66d38992590c52b0cf04f9e8017e754786a9bcec87a0",
+    "backend/modifications.py": "7fbcf145a484b5d4533b0aa36bd077bdd6f84e9745044bc65f8c40fc6e74fc87",
+    "backend/service.py": "f173895dafe1d520da4d8bea7b6a6717a8fbec97fe5034032baa63717ec5078a",
+    "backend/squadrons.py": "f0dd70a1fe4b52a61445c4e62c7b218b1c09d4c7ac18ee260f92ac7429dc8e63",
+    "client/game.vromfs.bin": "01f8e668ee2fbb7b74bd746258d11b0556f5c20545886fadb7d9792367a1636f",
+    "client/gui.vromfs.bin": "166354f8b728f57276c1d8fcaff724dcdf20e7755144bf725b7a389525141522",
+    "core/reactive_gui.py": "eba415286deee90f909e4fc78cc4e8d3082ba067edebc94e59aac47797bbaa0c",
+    "core/session_composer.py": "6e36c25755b55ef47067e15cefccd2f7d8ed079fc2fc89fc3bac972f577b5595",
+    "data/mode-worlds/catalog.json": "afecba3d35c4483a6a6803cf2ae4dd9d4aa973666b9e9821163036f473a07e31",
+    "data/modification-catalog.json": "3c3a4ca6924fc4190f8c9c2affe95e4ce76b9be9dfa3847c5de74adcba70a0b9",
+    "manifests/client.json": "af80e61ede8e38ec7c0e6510ea54cec1ecef590b0fdc573133114ee448b6ce15",
+    "manifests/published.json": "8a17b83ca0632056455f4dabd1dc57e7891f9223256349ed8d7d6adf87d44041"
+  },
+  "changes": {
+    "backend/air_bots.py": {
+      "before": "e0ff3ef2a0b04fac4462f422988be73358c5ab2821757ff674fd77025cdde8c4",
+      "after": "a966c16f92743794eaead84320565813bece6abd359614b414e5b9e1c803996d",
+      "edits": [
+        [
+          21184,
+          21211,
+          "air_bots-00.inc"
+        ]
+      ]
+    },
+    "backend/bots.py": {
+      "before": "b6077682a58316bcb1709fd76ec12e4c4a3eaff219f245233c9a4d1ee8aecf71",
+      "after": "1a1e320c38c7d669c8ba85da1fb45d4b60b492bdde5f0cadf762c1be4203123a",
+      "edits": [
+        [
+          58290,
+          58290,
+          "bots-00.inc"
+        ],
+        [
+          58494,
+          58494,
+          "bots-01.inc"
+        ],
+        [
+          59243,
+          59243,
+          "bots-02.inc"
+        ],
+        [
+          63840,
+          63840,
+          "bots-03.inc"
+        ],
+        [
+          65732,
+          65732,
+          "bots-04.inc"
+        ],
+        [
+          68714,
+          68714,
+          "bots-05.inc"
+        ],
+        [
+          69734,
+          69734,
+          "bots-06.inc"
+        ],
+        [
+          70000,
+          70000,
+          "bots-07.inc"
+        ],
+        [
+          71602,
+          71602,
+          "bots-08.inc"
+        ],
+        [
+          72077,
+          72077,
+          "bots-09.inc"
+        ]
+      ]
+    },
+    "backend/ground_player_ai.py": {
+      "before": "1b9e16e34d8d69378b9bd6aa6ed9d3e99a6493cf73b01dac56ce5b1b79c609b1",
+      "after": "d2812b17039530987c775cd659dbd46baccaf5997be4cf0522d19844f8266bd1",
+      "edits": [
+        [
+          11192,
+          11192,
+          "ground_player_ai-00.inc"
+        ]
+      ]
+    },
+    "backend/maps.py": {
+      "before": "1176253141628b7f21aa502a40cf68ddcb180cf152548827e67afb8a3444a113",
+      "after": "a5128bbc2c025b804abf318716aed8d714ca0a2f4a7de97d8eea7ba751e874df",
+      "edits": [
+        [
+          12120,
+          12120,
+          "maps-00.inc"
+        ],
+        [
+          13291,
+          13324,
+          "maps-01.inc"
+        ],
+        [
+          14321,
+          14321,
+          "maps-02.inc"
+        ],
+        [
+          16436,
+          16436,
+          "maps-03.inc"
+        ],
+        [
+          18955,
+          18955,
+          "maps-04.inc"
+        ],
+        [
+          20841,
+          20841,
+          "maps-05.inc"
+        ],
+        [
+          21814,
+          21843,
+          "maps-06.inc"
+        ],
+        [
+          22737,
+          22737,
+          "maps-07.inc"
+        ],
+        [
+          24847,
+          24847,
+          "maps-08.inc"
+        ],
+        [
+          24848,
+          24876,
+          "maps-09.inc"
+        ],
+        [
+          26046,
+          26096,
+          "maps-10.inc"
+        ],
+        [
+          26097,
+          26097,
+          "maps-11.inc"
+        ]
+      ]
+    },
+    "backend/modes.py": {
+      "before": "0b31a8fec5229766f30d66d38992590c52b0cf04f9e8017e754786a9bcec87a0",
+      "after": "0c6be3334e8f3eeea41f051d253c6dc4249286f38898fa6e18554427a146a4dc",
+      "edits": [
+        [
+          7371,
+          7371,
+          "modes-00.inc"
+        ],
+        [
+          9505,
+          9505,
+          "modes-01.inc"
+        ],
+        [
+          10046,
+          10046,
+          "modes-02.inc"
+        ],
+        [
+          20921,
+          20921,
+          "modes-03.inc"
+        ],
+        [
+          31115,
+          31115,
+          "modes-04.inc"
+        ]
+      ]
+    },
+    "backend/service.py": {
+      "before": "f173895dafe1d520da4d8bea7b6a6717a8fbec97fe5034032baa63717ec5078a",
+      "after": "faf0c781403ab16618bb41d33032dba020e403be22c46603ce4fbd065e193c0b",
+      "edits": [
+        [
+          146181,
+          146181,
+          "service-00.inc"
+        ],
+        [
+          267553,
+          267553,
+          "service-01.inc"
+        ]
+      ]
+    },
+    "backend/squadrons.py": {
+      "before": "f0dd70a1fe4b52a61445c4e62c7b218b1c09d4c7ac18ee260f92ac7429dc8e63",
+      "after": "717b6f9b6fffa557a06ca2cd0729530a0b4729c34876f64592871b15333d314a",
+      "edits": [
+        [
+          3853,
+          3853,
+          "squadrons-00.inc"
+        ]
+      ]
+    },
+    "core/reactive_gui.py": {
+      "before": "eba415286deee90f909e4fc78cc4e8d3082ba067edebc94e59aac47797bbaa0c",
+      "after": "568a45fe369587a953127b45e0aaf10105675df561c61e752e0692de0a3db491",
+      "edits": [
+        [
+          23585,
+          23680,
+          "reactive_gui-00.inc"
+        ],
+        [
+          36272,
+          36272,
+          "reactive_gui-01.inc"
+        ],
+        [
+          36460,
+          36460,
+          "reactive_gui-02.inc"
+        ],
+        [
+          36500,
+          36500,
+          "reactive_gui-03.inc"
+        ],
+        [
+          36501,
+          36501,
+          "reactive_gui-04.inc"
+        ]
+      ]
+    },
+    "core/session_composer.py": {
+      "before": "6e36c25755b55ef47067e15cefccd2f7d8ed079fc2fc89fc3bac972f577b5595",
+      "after": "e0fd190d5684f7deb842bec18cc5a7754d6fb1da62520c2520054bef05419994",
+      "edits": [
+        [
+          3752,
+          3752,
+          "session_composer-00.inc"
+        ],
+        [
+          8537,
+          8537,
+          "session_composer-01.inc"
+        ],
+        [
+          10211,
+          10211,
+          "session_composer-02.inc"
+        ],
+        [
+          23878,
+          23878,
+          "session_composer-03.inc"
+        ]
+      ]
+    }
+  }
+}

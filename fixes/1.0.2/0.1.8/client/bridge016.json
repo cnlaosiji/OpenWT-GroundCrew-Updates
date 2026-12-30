@@ -1,0 +1,80 @@
+{
+  "stock": {
+    "before": "6e36c25755b55ef47067e15cefccd2f7d8ed079fc2fc89fc3bac972f577b5595",
+    "after": "e0fd190d5684f7deb842bec18cc5a7754d6fb1da62520c2520054bef05419994",
+    "edits": [
+      [
+        3752,
+        3752,
+        "    if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n        names.add(deployment.GAME)\n"
+      ],
+      [
+        8537,
+        8537,
+        "            if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n                reactive_gui.apply_gc102_014_game(table)\n"
+      ],
+      [
+        10211,
+        10211,
+        "            if getattr(reactive_gui, 'GC102_015_UI', False) is True:\n                reactive_gui.apply_gc102_015_ui(table)\n"
+      ],
+      [
+        23878,
+        23878,
+        "        if getattr(reactive_gui, 'GC102_016_ACES', False) is True:\n            reactive_gui.apply_gc102_016_aces(table)\n"
+      ]
+    ]
+  },
+  "paired": {
+    "before": "a451e0dda1d6225e5c550f8f7ef98f7466305c060be04b7f841b02788588917d",
+    "after": "ffecb6d013d3a6536edd7f011a837b6134d03e7d27e30759b02b6d5dc3fe1aba",
+    "edits": [
+      [
+        3752,
+        3752,
+        "    if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n        names.add(deployment.GAME)\n"
+      ],
+      [
+        8694,
+        8694,
+        "            if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n                reactive_gui.apply_gc102_014_game(table)\n"
+      ],
+      [
+        10524,
+        10524,
+        "            if getattr(reactive_gui, 'GC102_015_UI', False) is True:\n                reactive_gui.apply_gc102_015_ui(table)\n"
+      ],
+      [
+        24191,
+        24191,
+        "        if getattr(reactive_gui, 'GC102_016_ACES', False) is True:\n            reactive_gui.apply_gc102_016_aces(table)\n"
+      ]
+    ]
+  },
+  "legacy": {
+    "before": "85f16c8e390af51a16a2bc26e6b386306b1603c22098a1cdac5c4b4823fd80e0",
+    "after": "971937aa60398cc1ff9814ff37e83b69f3baa0326b85b2873c1110870ec2e8f5",
+    "edits": [
+      [
+        3752,
+        3752,
+        "    if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n        names.add(deployment.GAME)\n"
+      ],
+      [
+        8684,
+        8684,
+        "            if getattr(reactive_gui, 'GC102_014_GAME', False) is True:\n                reactive_gui.apply_gc102_014_game(table)\n"
+      ],
+      [
+        10513,
+        10513,
+        "            if getattr(reactive_gui, 'GC102_015_UI', False) is True:\n                reactive_gui.apply_gc102_015_ui(table)\n"
+      ],
+      [
+        24180,
+        24180,
+        "        if getattr(reactive_gui, 'GC102_016_ACES', False) is True:\n            reactive_gui.apply_gc102_016_aces(table)\n"
+      ]
+    ]
+  }
+}

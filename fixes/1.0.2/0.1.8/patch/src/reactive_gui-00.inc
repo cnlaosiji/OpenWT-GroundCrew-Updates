@@ -1,0 +1,1 @@
+    return True  # GC102-001 always needs the offline purchase UI in the session

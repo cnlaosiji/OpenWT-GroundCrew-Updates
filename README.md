@@ -2,6 +2,16 @@
 
 这里维护 [OpenWT 地勤站](https://github.com/cnlaosiji/OpenWT-GroundCrew) 的补丁源码与离线发布工具。独立社区项目，和 OpenWT 原作者无隶属关系。请到[主仓库报告问题](https://github.com/cnlaosiji/OpenWT-GroundCrew/issues/new/choose)。本仓库不提供游戏本体、账号或存档。
 
+## OpenWT 1.0.2 综合补丁 0.1.8
+
+先把 [地勤站更新至 0.7.2 或更高版本](https://github.com/cnlaosiji/OpenWT-GroundCrew/releases/latest)，再从「更新中心」安装综合补丁。可直接从原版或 0.1.1 升级，无需安装 AI 模组。
+
+这是独立社区补丁，仅发布游戏差分，不含游戏本体和陆战 AI 调优模组。源码与发行附件保留 GPL-3.0-only 和 OpenWT 上游 MIT 许可原文。
+
+这份补丁包含 25 项修复与调整。普通陆历默认和经典随机分房改按整套编组的最高 BR 计算，保留已选的居中、固定档和自定义设置。
+
+[下载完整玩家包](https://github.com/cnlaosiji/OpenWT-GroundCrew-Updates/releases/download/groundcrew.fixes.v1_0_2-p2-v0.1.8/OpenWTFixes-0.1.8-win-x64.zip) · [安装与回退](fixes/1.0.2/0.1.8/) · [查看修复清单](fixes/1.0.2/0.1.8/FIXES.md)
+
 ## 目录
 
 - [OpenWT 1.0.2 综合补丁 0.1.1](fixes/1.0.2/0.1.1/) 修正配件批量购买和普通陆战选图。[下载玩家包及查看使用说明](https://github.com/cnlaosiji/OpenWT-GroundCrew-Updates/releases/tag/groundcrew.fixes.v1_0_2-v0.1.1)。
@@ -13,7 +23,7 @@
 
 每个 OpenWT 本体版本维护一个独立 ID 的累积修复包。以 1.0.2 为例，ID 为 groundcrew.fixes.v1_0_2。更新沿用此 ID，提升补丁版本，包含之前所有适用修复。不同上游构建需分别验收。每次发布都需列出修复编号、症状、适用范围、验证情况和已知问题。目录中的“版本补丁”分类独立于普通模组和火控。此处为发布约定，实际交付以 Releases 为准。
 
-## 本地构建与复验
+## 旧版火控的本地构建与复验
 
 在 Windows 使用可信的独立、未改动的 OpenWT 1.0.2 副本，先退出游戏。以下示例使用 PowerShell 7.5 和 .NET 10 SDK。外部客户端、原生 SDK 和游戏资源需自行提供，生成器只读取匹配的上游归档并生成差异数据。构建中会运行所选副本的 Python 和 SDK。
 
